@@ -84,6 +84,7 @@ Nadav Schneider, Tal Kadosh, Niranjan Hasabnis, Timothy Mattson, Yuval Pinter, G
 
 ## Service
 
+- [MSR'27](https://2027.msrconf.org/track/msr-2027-industry-track)
 - [ACM Transaction on Computer Architecture - TACO'26](https://dl.acm.org/journal/taco), [IEEE Transaction on Software Engineering - TSE'26](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=32), [MLSys'26](https://mlsys.org/virtual/2027/organizers)
 - [USENIX ATC'25](https://www.usenix.org/conference/atc25/call-for-papers), [POPL'25](https://conf.researchr.org/home/POPL-2025)
 - [ICSE'24](https://conf.researchr.org/committee/icse-2024/icse-2024-software-engineering-in-practice-software-engineering-in-practice), [FSE'24](https://2024.esec-fse.org/)
